@@ -35,7 +35,7 @@ Set the timeout of the query.<br>
 
 Set the full url (including REST prefix to the SDK).<br>
 
-##Example of use
+##Example of using
 
 ###Declaration
 
